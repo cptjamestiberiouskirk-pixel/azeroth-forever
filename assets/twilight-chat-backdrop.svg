@@ -400,17 +400,16 @@
   <!-- 1. Hanging molten-orange forged lantern (520, 294) -->
   <g class="lantern-flicker">
     <circle cx="520" cy="294" r="118" fill="url(#amberHaloWide)" filter="url(#softGlow)"/>
-    <circle cx="520" cy="294" r="42" fill="url(#amberCore)" filter="url(#beaconBloom)"/>
-    <ellipse cx="520" cy="294" rx="16" ry="20" fill="#FFF3CF" opacity="0.68" filter="url(#beaconBloom)"/>
+    <circle cx="520" cy="294" r="42" fill="url(#amberCore)" opacity="0.48" filter="url(#beaconBloom)"/>
+    <ellipse cx="520" cy="294" rx="22" ry="26" fill="url(#amberCore)" opacity="0.32" filter="url(#beaconBloom)"/>
   </g>
 
-  <!-- 2. Blazing left wall brazier (347, 722) -->
+  <!-- 2. Blazing left wall brazier (328, 668 — centered inside iron fire basket) -->
   <g class="brazier-blaze">
-    <ellipse cx="347" cy="716" rx="162" ry="120" fill="url(#brazierHaloWide)" filter="url(#softGlow)"/>
+    <ellipse cx="328" cy="668" rx="145" ry="105" fill="url(#brazierHaloWide)" opacity="0.72" filter="url(#softGlow)"/>
   </g>
   <g class="brazier-core">
-    <ellipse cx="347" cy="720" rx="60" ry="44" fill="url(#brazierCore)" filter="url(#beaconBloom)"/>
-    <ellipse cx="347" cy="712" rx="26" ry="28" fill="#FFE7B3" opacity="0.66" filter="url(#beaconBloom)"/>
+    <ellipse cx="328" cy="668" rx="54" ry="40" fill="url(#brazierCore)" opacity="0.48" filter="url(#beaconBloom)"/>
   </g>
 
   <!-- 3. Left column violet runes (173, 536) -->
@@ -428,11 +427,11 @@
     <circle cx="1360" cy="540" r="2.8" fill="#FFD188" opacity="0.82" filter="url(#moteBloom)"/>
   </g>
 
-  <!-- 5. Right carved stone arcane-violet lantern (1394, 554) -->
+  <!-- 5. Right carved stone arcane-violet lantern (1390, 548) -->
   <g class="rune-pulse-r">
-    <circle cx="1394" cy="554" r="96" fill="url(#runeVioletWide)" filter="url(#softGlow)"/>
-    <circle cx="1394" cy="554" r="34" fill="url(#runeVioletCore)" filter="url(#beaconBloom)"/>
-    <ellipse cx="1394" cy="554" rx="13" ry="16" fill="#F5EBFF" opacity="0.78" filter="url(#moteBloom)"/>
+    <circle cx="1390" cy="548" r="96" fill="url(#runeVioletWide)" opacity="0.68" filter="url(#softGlow)"/>
+    <ellipse cx="1390" cy="548" rx="34" ry="38" fill="url(#runeVioletCore)" opacity="0.46" filter="url(#beaconBloom)"/>
+    <ellipse cx="1390" cy="548" rx="18" ry="22" fill="url(#runeVioletCore)" opacity="0.28" filter="url(#moteBloom)"/>
   </g>
 
   <!-- Corridor-masked seamless rising arcane violet/lavender motes (attenuated over x=440..1160) -->

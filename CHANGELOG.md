@@ -4,6 +4,10 @@ All notable changes to **Azeroth Forever** are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- Replaced static base wallpaper PNGs with full Kyoto-style rendered `1440×900` UI previews (`docs/dawn-home-preview.png`, `docs/dawn-chat-preview.png`, `docs/twilight-home-preview.png`, `docs/twilight-chat-preview.png`) mounting the live `themes/*.json` palettes and `assets/*.svg` wallpapers in Chromium.
+- Refined `assets/twilight-chat-backdrop.svg` brazier and lantern optical blooms (replacing hard-edged solid inner ellipses with soft radial gradients centered on the iron fire basket) and tightened `assets/dawn-chat-column.svg` shoulder feather (`0.84@7.5%`, `0.86@50%`) for cleaner left-edge prose legibility (`p10` body contrast `12.18:1`, `p50` `14.46:1`, `p90` `15.14:1`).
+
 ## [1.0.0] - 2026-12-22
 
 ### Added
