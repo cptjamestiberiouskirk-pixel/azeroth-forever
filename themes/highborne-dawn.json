@@ -1,0 +1,85 @@
+// Highborne Dawn (Light) — Azeroth Forever theme preset for Antigravity
+// Harmonized to the 1600×900 live-action cinema WebP stills:
+//   dawn-home.webp (center p50=#DBCBB0 / mean=#C1B6A2, flanks L=#6A5C47 / R=#978F80,
+//   sapphire lantern #6AA8FF, bronze hearth brazier #FFAB4C, waterfall mist #FFE7B8)
+//   dawn-chat.webp (continuous edge-to-edge: center p10=#544830, p50=#D7CBB5, p90=#F8EFDE).
+// Translucent surfaces (#rrggbbaa) let sunlit cinema atmosphere breathe through chrome
+// while keeping every seed and Prism token >= 4.5:1 WCAG AA across opaque surfaces,
+// translucent surfaces over #F4ECE0/#6A5C47/#FFFFFF, and dawn-chat-column.svg (0.84 center).
+// Note: Antigravity derives hover/selection tokens and applies hex colors across the
+// 18 Prism syntax slots (no separate italic/decorator/type keys in this schema).
+{
+  "id": "highborne-dawn",
+  "label": "Azeroth Forever",
+  "mode": "light",
+
+  // ── Seeds: 5 strict opaque 6-hex core tokens + 13 translucent/semantic extras ──
+  "seeds": {
+    // Core 5 (opaque #rrggbb only)
+    "background": "#F4ECE0",        // warm stone-parchment harmonized to dawn stills
+    "foreground": "#1E1711",        // deep warm iron-gall ink
+    "primary": "#1A4A99",           // Highborne royal sapphire (lantern crystal)
+    "primaryForeground": "#FCF8F0", // sunlit ivory (7.98:1 on primary)
+    "codeForeground": "#724306",    // burnished bronze-gold inline code
+
+    // Translucent elevated surfaces (#rrggbbaa)
+    "sidebar": "#E9DFCDDE",         // ~87% sunlit vellum rail
+    "card": "#FAF5EBD9",            // ~85% luminous parchment surface
+    "sidebarStrong": "#E1D4BCF5",   // ~96% warm vellum chrome
+    "cardStrong": "#FCF8F0F5",      // ~96% ivory-parchment popover/modal
+
+    // Translucent atmospheric glow & gilded/sapphire hairlines (#rrggbbaa)
+    "homeGlow": "#C8A06438",        // ~22% burnished gold ambient halo
+    "border": "#96713E30",          // ~19% antique bronze hairline
+    "cardBorder": "#C49C6254",      // ~33% burnished gold card rim
+    "borderStrong": "#825B285C",    // ~36% stronger bronze divider
+    "cardBorderStrong": "#1A4A9966",// ~40% royal sapphire focus/active rim
+
+    // Semantic status & hyperlink tokens (opaque #rrggbb, >= 4.5:1 all surfaces)
+    "link": "#15408D",              // deep royal sapphire hyperlink
+    "success": "#155835",           // botanical emerald
+    "warning": "#724104",           // deep amber-gold
+    "error": "#941E28"              // antique ruby
+  },
+
+  // ── Prism Syntax Tokens (18 supported slots; rich hue separation, muted warm-stone comment) ──
+  "syntax": {
+    "comment": "#5B4E3F",           // muted warm-stone archival note
+    "punctuation": "#4A3D31",       // crisp sepia-iron structural delimiters
+    "property": "#174B73",          // cerulean steel object keys/fields
+    "deleted": "#941E28",           // antique ruby diff removals
+    "inserted": "#155835",          // botanical emerald diff additions
+    "tag": "#8B242E",               // royal crimson markup tags
+    "constant": "#5B2C84",          // amethyst arcane constants/booleans
+    "number": "#7B3A0A",            // roasted copper-amber numeric literals
+    "string": "#165934",            // forest emerald string literals
+    "attrName": "#6F4106",          // burnished bronze attribute names
+    "builtin": "#1A4A99",           // royal sapphire built-ins/globals
+    "operator": "#6E2C4F",          // wine-plum operators/arrows
+    "variable": "#1E1711",          // deep warm ink identifiers
+    "attrValue": "#165934",         // forest emerald attribute values
+    "keyword": "#532887",           // imperial violet control keywords
+    "function": "#14408D",          // deep sapphire callables/methods
+    "className": "#6C3E05",         // antique gold classes/types
+    "regex": "#105460"              // deep teal arcane regex/escapes
+  },
+
+  // ── Hybrid cinema WebP + animated SVG wallpapers ──
+  "wallpapers": {
+    "home": {
+      "src": "assets/dawn-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/dawn-chat-backdrop.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/dawn-chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

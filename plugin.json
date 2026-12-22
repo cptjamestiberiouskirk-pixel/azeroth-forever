@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "azeroth-forever",
+  "displayName": "Azeroth Forever",
+  "description": "Paired Light & Dark fantasy themes (Highborne Dawn & Blackrock Twilight) with photorealistic animated SVG wallpapers and WCAG AA Prism syntax.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Jim Burke",
+    "url": "https://github.com/cptjamestiberiouskirk-pixel"
+  },
+  "homepage": "https://github.com/cptjamestiberiouskirk-pixel/azeroth-forever#readme",
+  "repository": "https://github.com/cptjamestiberiouskirk-pixel/azeroth-forever",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "light-theme",
+    "dark-theme",
+    "fantasy",
+    "animated-wallpaper",
+    "wcag-aa"
+  ],
+  "suggestedPrompts": [
+    "Tune the Azeroth Forever reading-column veil opacity or lantern glow strength",
+    "Customize the Highborne Dawn or Blackrock Twilight Prism syntax colors",
+    "Adjust the hearthfire ember or arcane mote animation speed in Azeroth Forever"
+  ]
+}

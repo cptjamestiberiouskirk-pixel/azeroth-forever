@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" preserveAspectRatio="none">
+<defs>
+<filter id="jewelBloom" x="-160%" y="-160%" width="420%" height="420%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="readingShield" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#F4ECE0" stop-opacity="0"/><stop offset="8%" stop-color="#F4ECE0" stop-opacity="0.54"/><stop offset="18%" stop-color="#F4ECE0" stop-opacity="0.82"/><stop offset="50%" stop-color="#F4ECE0" stop-opacity="0.84"/><stop offset="82%" stop-color="#F4ECE0" stop-opacity="0.82"/><stop offset="92%" stop-color="#F4ECE0" stop-opacity="0.54"/><stop offset="100%" stop-color="#F4ECE0" stop-opacity="0"/></linearGradient>
+<linearGradient id="edgeWashL" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#C8A064" stop-opacity="0.22"/><stop offset="46%" stop-color="#6AA8FF" stop-opacity="0.09"/><stop offset="100%" stop-color="#F4ECE0" stop-opacity="0"/></linearGradient>
+<linearGradient id="edgeWashR" x1="1" y1="0" x2="0" y2="0"><stop offset="0%" stop-color="#C8A064" stop-opacity="0.22"/><stop offset="46%" stop-color="#6AA8FF" stop-opacity="0.09"/><stop offset="100%" stop-color="#F4ECE0" stop-opacity="0"/></linearGradient>
+<linearGradient id="hairlineGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#C8A064" stop-opacity="0.04"/><stop offset="10%" stop-color="#C8922E" stop-opacity="0.62"/><stop offset="50%" stop-color="#A87A38" stop-opacity="0.46"/><stop offset="90%" stop-color="#C8922E" stop-opacity="0.62"/><stop offset="100%" stop-color="#C8A064" stop-opacity="0.04"/></linearGradient>
+<linearGradient id="hairlineSapphire" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1A4A99" stop-opacity="0.03"/><stop offset="16%" stop-color="#2A66C8" stop-opacity="0.34"/><stop offset="50%" stop-color="#6AA8FF" stop-opacity="0.30"/><stop offset="84%" stop-color="#2A66C8" stop-opacity="0.34"/><stop offset="100%" stop-color="#1A4A99" stop-opacity="0.03"/></linearGradient>
+<linearGradient id="gutterFadeVert" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="14%" stop-color="#FFFFFF" stop-opacity="0.90"/><stop offset="86%" stop-color="#FFFFFF" stop-opacity="0.90"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<mask id="gutterMoteMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1000"><rect x="0" y="0" width="30" height="1000" fill="url(#gutterFadeVert)"/><rect x="970" y="0" width="30" height="1000" fill="url(#gutterFadeVert)"/></mask>
+<g id="gutterStreakTile">
+<rect x="8" y="42" width="1.2" height="22" rx="0.6" fill="#E8B854" opacity="0.52"/>
+<rect x="20" y="136" width="1.1" height="18" rx="0.55" fill="#6AA8FF" opacity="0.46"/>
+<rect x="13" y="248" width="1.2" height="26" rx="0.6" fill="#FFD98E" opacity="0.50"/>
+<rect x="24" y="348" width="1.0" height="16" rx="0.5" fill="#8DC2FF" opacity="0.44"/>
+<rect x="10" y="432" width="1.2" height="20" rx="0.6" fill="#E8B854" opacity="0.48"/>
+<rect x="975" y="76" width="1.1" height="18" rx="0.55" fill="#8DC2FF" opacity="0.46"/>
+<rect x="988" y="182" width="1.2" height="24" rx="0.6" fill="#FFD98E" opacity="0.52"/>
+<rect x="979" y="294" width="1.0" height="16" rx="0.5" fill="#6AA8FF" opacity="0.44"/>
+<rect x="991" y="392" width="1.2" height="22" rx="0.6" fill="#E8B854" opacity="0.50"/>
+<rect x="983" y="468" width="1.1" height="16" rx="0.55" fill="#FFD98E" opacity="0.46"/>
+</g>
+<linearGradient id="cornerVignetteT" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#C8A064" stop-opacity="0.11"/><stop offset="100%" stop-color="#F4ECE0" stop-opacity="0"/></linearGradient>
+<linearGradient id="cornerVignetteB" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#C8A064" stop-opacity="0.11"/><stop offset="100%" stop-color="#F4ECE0" stop-opacity="0"/></linearGradient>
+</defs>
+<style><![CDATA[
+.edge-glow-breathe{animation:edgeWashPulse 9.2s ease-in-out infinite}
+.hairline-breathe{animation:hairlinePulse 7.8s ease-in-out infinite}
+.gutter-motes{animation:gutterRise 22s linear infinite}
+.glint-a{animation:glintPulse 5.4s ease-in-out infinite}
+.glint-b{animation:glintPulse 6.3s ease-in-out -2.7s infinite}
+.glint-c{animation:glintPulse 7.1s ease-in-out -4.1s infinite}
+@keyframes edgeWashPulse{0%,100%{opacity:0.72}50%{opacity:1}}
+@keyframes hairlinePulse{0%,100%{opacity:0.68}50%{opacity:0.96}}
+@keyframes gutterRise{from{transform:translateY(0px)}to{transform:translateY(-500px)}}
+@keyframes glintPulse{0%,100%{opacity:0.34}50%{opacity:0.95}}
+@media (prefers-reduced-motion: reduce){
+.edge-glow-breathe,.hairline-breathe,.gutter-motes,.glint-a,.glint-b,.glint-c{animation:none !important}
+.edge-glow-breathe{opacity:0.85}.hairline-breathe{opacity:0.82}.gutter-motes{opacity:0.36}.glint-a,.glint-b,.glint-c{opacity:0.66}
+}
+]]></style>
+<rect x="0" y="0" width="1000" height="1000" fill="url(#readingShield)"/>
+<rect x="0" y="0" width="35" height="135" fill="url(#cornerVignetteT)"/>
+<rect x="965" y="0" width="35" height="135" fill="url(#cornerVignetteT)"/>
+<rect x="0" y="865" width="35" height="135" fill="url(#cornerVignetteB)"/>
+<rect x="965" y="865" width="35" height="135" fill="url(#cornerVignetteB)"/>
+<g class="edge-glow-breathe"><rect x="0" y="0" width="35" height="1000" fill="url(#edgeWashL)"/><rect x="965" y="0" width="35" height="1000" fill="url(#edgeWashR)"/></g>
+<g mask="url(#gutterMoteMask)"><g class="gutter-motes"><use href="#gutterStreakTile" x="0" y="0"/><use href="#gutterStreakTile" x="0" y="500"/><use href="#gutterStreakTile" x="0" y="1000"/></g></g>
+<g class="hairline-breathe">
+<line x1="16" y1="22" x2="16" y2="978" stroke="url(#hairlineGold)" stroke-width="1.15" vector-effect="non-scaling-stroke"/>
+<line x1="23" y1="42" x2="23" y2="958" stroke="url(#hairlineSapphire)" stroke-width="0.9" vector-effect="non-scaling-stroke"/>
+<line x1="977" y1="42" x2="977" y2="958" stroke="url(#hairlineSapphire)" stroke-width="0.9" vector-effect="non-scaling-stroke"/>
+<line x1="984" y1="22" x2="984" y2="978" stroke="url(#hairlineGold)" stroke-width="1.15" vector-effect="non-scaling-stroke"/>
+</g>
+<g>
+<path d="M9,34L16,26L23,34L27,34M973,34L977,34L984,26L991,34M9,966L16,974L23,966L27,966M973,966L977,966L984,974L991,966" fill="none" stroke="#C8A064" stroke-width="0.95" stroke-opacity="0.62" vector-effect="non-scaling-stroke"/>
+<path d="M11,48L27,48M11,952L27,952M973,48L989,48M973,952L989,952" fill="none" stroke="#2A66C8" stroke-width="0.82" stroke-opacity="0.44" vector-effect="non-scaling-stroke"/>
+<path d="M13,58L19,58M981,58L987,58M13,942L19,942M981,942L987,942" fill="none" stroke="#C8A064" stroke-width="0.72" stroke-opacity="0.48" vector-effect="non-scaling-stroke"/>
+<path d="M10,95L16,95M23,95L29,95M971,95L977,95M984,95L990,95M10,225L16,225M23,225L29,225M971,225L977,225M984,225L990,225M10,365L16,365M23,365L29,365M971,365L977,365M984,365L990,365M10,500L16,500M23,500L29,500M971,500L977,500M984,500L990,500M10,635L16,635M23,635L29,635M971,635L977,635M984,635L990,635M10,775L16,775M23,775L29,775M971,775L977,775M984,775L990,775M10,905L16,905M23,905L29,905M971,905L977,905M984,905L990,905" stroke="#C8A064" stroke-width="0.9" stroke-opacity="0.52" vector-effect="non-scaling-stroke"/>
+<path d="M12,491L16,486L20,491M12,509L16,514L20,509M980,491L984,486L988,491M980,509L984,514L988,509" fill="none" stroke="#2A66C8" stroke-width="0.78" stroke-opacity="0.45" vector-effect="non-scaling-stroke"/>
+<path class="glint-a" d="M18,91L21,95L18,99L15,95Z" fill="#D8A844" opacity="0.76" filter="url(#jewelBloom)"/>
+<path class="glint-a" d="M982,91L985,95L982,99L979,95Z" fill="#D8A844" opacity="0.76" filter="url(#jewelBloom)"/>
+<circle class="glint-b" cx="18" cy="160" r="1.9" fill="#5A96F0" opacity="0.66" filter="url(#jewelBloom)"/>
+<circle class="glint-b" cx="982" cy="160" r="1.9" fill="#5A96F0" opacity="0.66" filter="url(#jewelBloom)"/>
+<circle class="glint-c" cx="18" cy="300" r="1.8" fill="#D8A844" opacity="0.60" filter="url(#jewelBloom)"/>
+<circle class="glint-c" cx="982" cy="300" r="1.8" fill="#D8A844" opacity="0.60" filter="url(#jewelBloom)"/>
+<path class="glint-b" d="M18,496L21.2,500L18,504L14.8,500Z" fill="#2A66C8" opacity="0.78" filter="url(#jewelBloom)"/>
+<path class="glint-b" d="M982,496L985.2,500L982,504L978.8,500Z" fill="#2A66C8" opacity="0.78" filter="url(#jewelBloom)"/>
+<circle class="glint-c" cx="18" cy="700" r="1.8" fill="#D8A844" opacity="0.60" filter="url(#jewelBloom)"/>
+<circle class="glint-c" cx="982" cy="700" r="1.8" fill="#D8A844" opacity="0.60" filter="url(#jewelBloom)"/>
+<circle class="glint-a" cx="18" cy="840" r="1.9" fill="#5A96F0" opacity="0.66" filter="url(#jewelBloom)"/>
+<circle class="glint-a" cx="982" cy="840" r="1.9" fill="#5A96F0" opacity="0.66" filter="url(#jewelBloom)"/>
+<path class="glint-a" d="M18,901L21,905L18,909L15,905Z" fill="#D8A844" opacity="0.76" filter="url(#jewelBloom)"/>
+<path class="glint-a" d="M982,901L985,905L982,909L979,905Z" fill="#D8A844" opacity="0.76" filter="url(#jewelBloom)"/>
+</g>
+</svg>

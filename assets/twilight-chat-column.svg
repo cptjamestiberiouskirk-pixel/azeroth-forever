@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+<defs>
+<linearGradient id="shieldFade" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#0E0D14" stop-opacity="0"/>
+<stop offset="3.5%" stop-color="#0E0D14" stop-opacity="0.52"/>
+<stop offset="7.5%" stop-color="#0E0D14" stop-opacity="0.78"/>
+<stop offset="50%" stop-color="#0E0D14" stop-opacity="0.80"/>
+<stop offset="92.5%" stop-color="#0E0D14" stop-opacity="0.78"/>
+<stop offset="96.5%" stop-color="#0E0D14" stop-opacity="0.52"/>
+<stop offset="100%" stop-color="#0E0D14" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="centerVignette" cx="50%" cy="46%" r="58%">
+<stop offset="0%" stop-color="#0A090F" stop-opacity="0.06"/>
+<stop offset="55%" stop-color="#0E0D14" stop-opacity="0.02"/>
+<stop offset="100%" stop-color="#0E0D14" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="edgeWashL" x1="0" y1="0" x2="35" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset="0%" stop-color="#F07B32" stop-opacity="0.105"/>
+<stop offset="44%" stop-color="#B980FF" stop-opacity="0.068"/>
+<stop offset="100%" stop-color="#0E0D14" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="edgeWashR" x1="965" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset="0%" stop-color="#0E0D14" stop-opacity="0"/>
+<stop offset="56%" stop-color="#BA88FF" stop-opacity="0.072"/>
+<stop offset="100%" stop-color="#F07B32" stop-opacity="0.095"/>
+</linearGradient>
+<linearGradient id="edgeVertFade" x1="0" y1="0" x2="0" y2="1000" gradientUnits="userSpaceOnUse">
+<stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+<stop offset="14%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+<stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+<stop offset="86%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+<stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.20"/>
+</linearGradient>
+<mask id="edgeFadeMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1000"><rect width="1000" height="1000" fill="url(#edgeVertFade)"/></mask>
+<linearGradient id="gutterViolet" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#CCA8FF" stop-opacity="0"/>
+<stop offset="12%" stop-color="#CCA8FF" stop-opacity="0.44"/>
+<stop offset="50%" stop-color="#A874D9" stop-opacity="0.28"/>
+<stop offset="88%" stop-color="#CCA8FF" stop-opacity="0.44"/>
+<stop offset="100%" stop-color="#CCA8FF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="gutterEmber" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#F07B32" stop-opacity="0"/>
+<stop offset="20%" stop-color="#F07B32" stop-opacity="0.34"/>
+<stop offset="50%" stop-color="#FFA447" stop-opacity="0.22"/>
+<stop offset="80%" stop-color="#F07B32" stop-opacity="0.34"/>
+<stop offset="100%" stop-color="#F07B32" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="streakEmber" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#FFE4B0" stop-opacity="0"/>
+<stop offset="44%" stop-color="#FFA447" stop-opacity="0.90"/>
+<stop offset="82%" stop-color="#F07B32" stop-opacity="0.52"/>
+<stop offset="100%" stop-color="#F07B32" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="streakViolet" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#EFE2FF" stop-opacity="0"/>
+<stop offset="42%" stop-color="#C692FF" stop-opacity="0.88"/>
+<stop offset="82%" stop-color="#8A4BE0" stop-opacity="0.44"/>
+<stop offset="100%" stop-color="#8A4BE0" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="glintEmber"><stop offset="0%" stop-color="#FFDCA0" stop-opacity="0.86"/><stop offset="45%" stop-color="#F07B32" stop-opacity="0.28"/><stop offset="100%" stop-color="#F07B32" stop-opacity="0"/></radialGradient>
+<radialGradient id="glintViolet"><stop offset="0%" stop-color="#F0E2FF" stop-opacity="0.86"/><stop offset="45%" stop-color="#CCA8FF" stop-opacity="0.28"/><stop offset="100%" stop-color="#A874D9" stop-opacity="0"/></radialGradient>
+<filter id="edgeGlintGlow" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<g id="edgeStreakFarTile">
+<ellipse cx="6" cy="54" rx="1.05" ry="12" fill="url(#streakEmber)" opacity="0.24"/>
+<ellipse cx="14" cy="146" rx="0.9" ry="10" fill="url(#streakViolet)" opacity="0.20"/>
+<ellipse cx="9" cy="242" rx="1.0" ry="11" fill="url(#streakEmber)" opacity="0.21"/>
+<ellipse cx="26" cy="328" rx="0.85" ry="9" fill="url(#streakViolet)" opacity="0.16"/>
+<ellipse cx="11" cy="414" rx="1.05" ry="13" fill="url(#streakEmber)" opacity="0.22"/>
+<ellipse cx="21" cy="472" rx="0.85" ry="8" fill="url(#streakViolet)" opacity="0.18"/>
+<ellipse cx="974" cy="78" rx="0.95" ry="11" fill="url(#streakViolet)" opacity="0.22"/>
+<ellipse cx="989" cy="164" rx="0.9" ry="10" fill="url(#streakEmber)" opacity="0.21"/>
+<ellipse cx="982" cy="258" rx="0.85" ry="9" fill="url(#streakViolet)" opacity="0.17"/>
+<ellipse cx="994" cy="348" rx="1.05" ry="13" fill="url(#streakViolet)" opacity="0.21"/>
+<ellipse cx="976" cy="432" rx="0.9" ry="10" fill="url(#streakEmber)" opacity="0.19"/>
+<ellipse cx="991" cy="486" rx="0.85" ry="8" fill="url(#streakViolet)" opacity="0.16"/>
+</g>
+<g id="edgeStreakNearTile">
+<ellipse cx="4" cy="94" rx="1.2" ry="14" fill="url(#streakEmber)" opacity="0.30"/>
+<ellipse cx="12" cy="192" rx="1.05" ry="12" fill="url(#streakViolet)" opacity="0.26"/>
+<ellipse cx="24" cy="284" rx="0.95" ry="11" fill="url(#streakEmber)" opacity="0.22"/>
+<ellipse cx="8" cy="372" rx="1.15" ry="14" fill="url(#streakViolet)" opacity="0.28"/>
+<ellipse cx="27" cy="456" rx="0.85" ry="10" fill="url(#streakEmber)" opacity="0.18"/>
+<ellipse cx="995" cy="58" rx="1.15" ry="14" fill="url(#streakViolet)" opacity="0.28"/>
+<ellipse cx="979" cy="176" rx="1.0" ry="12" fill="url(#streakEmber)" opacity="0.24"/>
+<ellipse cx="990" cy="276" rx="1.15" ry="15" fill="url(#streakViolet)" opacity="0.30"/>
+<ellipse cx="973" cy="384" rx="0.9" ry="10" fill="url(#streakEmber)" opacity="0.20"/>
+<ellipse cx="986" cy="462" rx="1.1" ry="13" fill="url(#streakViolet)" opacity="0.26"/>
+</g>
+</defs>
+<style><![CDATA[
+.edge-wash-l{animation:washBreath 8.2s ease-in-out infinite}.edge-wash-r{animation:washBreath 9.4s ease-in-out -2.8s infinite}.gutter-breathe{animation:gutterPulse 9.6s ease-in-out -1.4s infinite}.streak-rise-far{animation:streakUp 24s linear infinite}.streak-rise-near{animation:streakUp 18s linear -5.2s infinite}.rune-trim{animation:runeBreath 10.8s ease-in-out infinite}.glint-a{animation:glintPulse 5.8s ease-in-out infinite}.glint-b{animation:glintPulse 6.9s ease-in-out -2.7s infinite}.glint-c{animation:glintPulse 8.4s ease-in-out -4.1s infinite}
+@keyframes washBreath{0%,100%{opacity:.72}50%{opacity:1}}
+@keyframes gutterPulse{0%,100%{opacity:.64}50%{opacity:.96}}
+@keyframes streakUp{0%{transform:translate(0px,0px)}100%{transform:translate(0px,-500px)}}
+@keyframes runeBreath{0%,100%{opacity:.3}50%{opacity:.52}}
+@keyframes glintPulse{0%,100%{opacity:.38}50%{opacity:.96}}
+@media (prefers-reduced-motion: reduce){.edge-wash-l,.edge-wash-r,.gutter-breathe,.streak-rise-far,.streak-rise-near,.rune-trim,.glint-a,.glint-b,.glint-c{animation:none !important}.edge-wash-l,.edge-wash-r{opacity:.84}.gutter-breathe{opacity:.8}.streak-rise-far,.streak-rise-near{opacity:.65}.rune-trim{opacity:.42}.glint-a,.glint-b,.glint-c{opacity:.64}}
+]]></style>
+<rect width="1000" height="1000" fill="url(#shieldFade)"/>
+<rect x="60" y="0" width="880" height="1000" fill="url(#centerVignette)"/>
+<g mask="url(#edgeFadeMask)">
+<rect class="edge-wash-l" x="0" y="0" width="35" height="1000" fill="url(#edgeWashL)"/>
+<rect class="edge-wash-r" x="965" y="0" width="35" height="1000" fill="url(#edgeWashR)"/>
+<g class="streak-rise-far"><use href="#edgeStreakFarTile" x="0" y="0"/><use href="#edgeStreakFarTile" x="0" y="500"/><use href="#edgeStreakFarTile" x="0" y="1000"/></g>
+<g class="streak-rise-near"><use href="#edgeStreakNearTile" x="0" y="0"/><use href="#edgeStreakNearTile" x="0" y="500"/><use href="#edgeStreakNearTile" x="0" y="1000"/></g>
+</g>
+<g class="gutter-breathe">
+<line x1="16" y1="20" x2="16" y2="980" stroke="url(#gutterViolet)" stroke-width="1.05" vector-effect="non-scaling-stroke"/>
+<line x1="23" y1="42" x2="23" y2="958" stroke="url(#gutterEmber)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+<line x1="977" y1="42" x2="977" y2="958" stroke="url(#gutterEmber)" stroke-width="0.8" vector-effect="non-scaling-stroke"/>
+<line x1="984" y1="20" x2="984" y2="980" stroke="url(#gutterViolet)" stroke-width="1.05" vector-effect="non-scaling-stroke"/>
+</g>
+<g class="rune-trim" fill="none" stroke-width="0.9">
+<path d="M11,30V12H34M16,38V18H28M989,30V12H966M984,38V18H972" stroke="#CCA8FF" vector-effect="non-scaling-stroke"/>
+<path d="M11,970V988H34M16,962V982H28M989,970V988H966M984,962V982H972" stroke="#F07B32" vector-effect="non-scaling-stroke"/>
+<path d="M14,492L18,500L14,508M22,494L19,500L22,506M986,492L982,500L986,508M978,494L981,500L978,506" stroke="#CCA8FF" vector-effect="non-scaling-stroke"/>
+</g>
+<g stroke="#CCA8FF" stroke-width="0.75" opacity="0.26" fill="none"><path d="M12,120H25M975,120H988M12,280H25M975,280H988M12,500H26M974,500H988M12,720H25M975,720H988M12,880H25M975,880H988" vector-effect="non-scaling-stroke"/></g>
+<g class="glint-a" filter="url(#edgeGlintGlow)"><circle cx="18" cy="120" r="8.5" fill="url(#glintEmber)" opacity="0.62"/><circle cx="18" cy="120" r="2" fill="#FFE0A6" opacity="0.94"/><circle cx="982" cy="120" r="8.5" fill="url(#glintViolet)" opacity="0.62"/><circle cx="982" cy="120" r="2" fill="#EFE2FF" opacity="0.94"/><circle cx="18" cy="720" r="8.5" fill="url(#glintEmber)" opacity="0.62"/><circle cx="18" cy="720" r="2" fill="#FFE0A6" opacity="0.94"/><circle cx="982" cy="720" r="8.5" fill="url(#glintViolet)" opacity="0.62"/><circle cx="982" cy="720" r="2" fill="#EFE2FF" opacity="0.94"/></g>
+<g class="glint-b" filter="url(#edgeGlintGlow)"><circle cx="18" cy="280" r="8.5" fill="url(#glintViolet)" opacity="0.62"/><circle cx="18" cy="280" r="2" fill="#EFE2FF" opacity="0.94"/><circle cx="982" cy="280" r="8.5" fill="url(#glintEmber)" opacity="0.62"/><circle cx="982" cy="280" r="2" fill="#FFE0A6" opacity="0.94"/><circle cx="18" cy="880" r="8.5" fill="url(#glintViolet)" opacity="0.62"/><circle cx="18" cy="880" r="2" fill="#EFE2FF" opacity="0.94"/><circle cx="982" cy="880" r="8.5" fill="url(#glintEmber)" opacity="0.62"/><circle cx="982" cy="880" r="2" fill="#FFE0A6" opacity="0.94"/></g>
+<g class="glint-c" filter="url(#edgeGlintGlow)"><path d="M18,495L21.2,500L18,505L14.8,500Z" fill="#EFE2FF" opacity="0.88"/><path d="M982,495L985.2,500L982,505L978.8,500Z" fill="#EFE2FF" opacity="0.88"/></g>
+</svg>

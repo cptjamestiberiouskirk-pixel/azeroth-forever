@@ -1,0 +1,85 @@
+// Blackrock Twilight (Dark) — Azeroth Forever theme preset for Antigravity
+// Harmonized to empirical 1600x900 cinema WebP swatches:
+//   twilight-home.webp (center p10=#0E110F p50=#2C313C p90=#535669, flanks #1F1919/#21242E,
+//     beacons amber #FFA447, brazier #FF7830, arcane runes #B980FF/#BA88FF)
+//   twilight-chat.webp (continuous edge-to-edge gorge: center p10=#241915 p50=#27343F
+//     p90=#404952, warm #97603B, cool #3A4C5B, lantern #FFA447, stone lantern #CA9CFF)
+// Translucent slate-obsidian chrome (#rrggbbaa) keeps every body, semantic, and Prism
+// syntax token >= 4.5:1 WCAG AA across opaque surfaces, simulated shadow (#06050A) and
+// flank-bleed (#4E2F78) backdrops, AND twilight-chat-column.svg (0.80 center shield)
+// composited over twilight-chat.webp p10/p50/p90 (and even molten lantern #FFA447).
+{
+  "id": "blackrock-twilight",
+  "label": "Azeroth Forever",
+  "mode": "dark",
+
+  // ── Seeds: 5 strict opaque 6-hex core tokens + 13 translucent/semantic extras ──
+  "seeds": {
+    // Core 5 (opaque #rrggbb only)
+    "background": "#0E0D14",        // Deep storm-obsidian anchor matching artwork
+    "foreground": "#F1EBE2",        // Warm parchment-ivory body text
+    "primary": "#F07B32",           // Molten ember matching painted lanterns & braziers
+    "primaryForeground": "#140A04", // Charred obsidian ink on primary (7.06:1)
+    "codeForeground": "#CCA8FF",    // Luminous arcane violet inline code
+
+    // Translucent slate-obsidian surfaces (#rrggbbaa)
+    "sidebar": "#0C0E14DC",         // ~86% storm-obsidian navigation rail
+    "card": "#191B26D4",            // ~83% wet-basalt obsidian card surface
+    "sidebarStrong": "#080A0FF2",   // ~95% near-opaque obsidian chrome
+    "cardStrong": "#1D202EF2",      // ~95% near-opaque slate-obsidian popover/modal
+
+    // Translucent ember & arcane-violet atmospheric glow & hairlines (#rrggbbaa)
+    "homeGlow": "#F07B3233",        // ~20% molten-ember ambient halo
+    "border": "#B980FF2E",          // ~18% arcane-violet structural hairline
+    "cardBorder": "#F07B323D",      // ~24% molten-ember card rim
+    "borderStrong": "#CCA8FF59",    // ~35% elevated arcane-violet focus hairline
+    "cardBorderStrong": "#F07B3278",// ~47% elevated molten-ember active card rim
+
+    // Semantic status & hyperlink tokens (opaque #rrggbb, >= 4.5:1 all surfaces)
+    "link": "#FFA25E",              // Bright ember-amber hyperlink
+    "success": "#6EDE9F",           // Fel-jade confirmation
+    "warning": "#FFC168",           // Forge-gold caution
+    "error": "#FF8484"              // Ember-crimson error
+  },
+
+  // ── Prism Syntax Tokens (18 supported slots; rich hue separation, AA >= 4.5:1) ──
+  "syntax": {
+    "comment": "#9794B0",           // Muted storm-lavender annotation
+    "punctuation": "#B5B0C9",       // Soft lavender-slate delimiters & braces
+    "property": "#FFB478",          // Warm ember-peach object keys & fields
+    "deleted": "#FF8484",           // Ember-crimson diff removals
+    "inserted": "#6EDE9F",          // Fel-jade diff additions
+    "tag": "#FF8F72",               // Molten coral markup tags
+    "constant": "#D6B2FF",          // Pale arcane-violet constants & booleans
+    "number": "#FFAC68",            // Forge-amber numeric literals
+    "string": "#84E0A8",            // Hearth-jade string literals
+    "attrName": "#F7CD82",          // Burnished gold attribute names
+    "builtin": "#8CC8FF",           // Rain-sapphire built-ins & globals
+    "operator": "#E5A2F0",          // Arcane-orchid operators & arrows
+    "variable": "#F1EBE2",          // Parchment-ivory identifiers
+    "attrValue": "#84E0A8",         // Hearth-jade attribute values
+    "keyword": "#CCA8FF",           // Luminous arcane-violet control keywords
+    "function": "#FF9B54",          // Bright molten-ember callables
+    "className": "#FFD78E",         // Sunlit forge-gold classes & types
+    "regex": "#74DCE4"              // Glacial rain-cyan regex & escapes
+  },
+
+  // ── Hybrid cinema WebP + animated SVG wallpapers ──
+  "wallpapers": {
+    "home": {
+      "src": "assets/twilight-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/twilight-chat-backdrop.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/twilight-chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
